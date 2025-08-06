@@ -1,0 +1,4 @@
+transformers>=4.42.0
+accelerate
+torch
+huggingface_hub

@@ -1,0 +1,14 @@
+{
+    "visible_devices": ["R1", "R2"],
+    "snapshots": {
+      "R1": {
+        "ospf_neighbors": ["R2"],
+        "routing_table": ["10.10.10.0/24 via R2"]
+      },
+      "R2": {
+        "ospf_neighbors": ["R1", "R3"],
+        "routing_table": ["10.10.10.0/24 via R1"]
+      }
+    }
+  }
+  
